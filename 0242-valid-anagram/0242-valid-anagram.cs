@@ -5,16 +5,9 @@ public class Solution {
 
         if(s.Length!=t.Length) return false;
 
-        foreach(char aso in s){
+        foreach (char ch in s) {
 
-            if(dict.ContainsKey(aso)){
-
-                dict[aso]+=1;
-
-            }
-            else{
-                dict[aso] = 1;
-            }
+            dict[ch] = dict.GetValueOrDefault(ch) + 1;
 
         }
 
