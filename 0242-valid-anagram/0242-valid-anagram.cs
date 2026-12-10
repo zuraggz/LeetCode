@@ -3,6 +3,8 @@ public class Solution {
         
         Dictionary<char, int> dict = new Dictionary<char, int>();
 
+        if(s.Length!=t.Length) return false;
+
         foreach(char aso in s){
 
             if(dict.ContainsKey(aso)){
