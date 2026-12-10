@@ -1,38 +1,29 @@
 public class Solution {
     public bool IsAnagram(string s, string t) {
         
-        Dictionary<char, int> dict = new Dictionary<char, int>();
+        if (s.Length != t.Length) {
+            return false;
+        }
+    
+        int[] count = new int[26];
 
-        if(s.Length!=t.Length) return false;
-
-        foreach (char ch in s) {
-
-            dict[ch] = dict.GetValueOrDefault(ch) + 1;
-
+        
+        foreach (char letter in s) {
+            int index = letter - 'a';  
+            count[index] = count[index] + 1;
         }
 
-        foreach(char aso in t){
+        foreach (char letter in t) {
+            int index = letter - 'a';
+            count[index] = count[index] - 1;
+        }
 
-            if(dict.ContainsKey(aso)){
-
-                dict[aso]-=1;
-
-                if(dict[aso] == 0){
-
-                    dict.Remove(aso);
-
-                }
-
-            }
-            else
-            {
+        for (int i = 0; i < 26; i++) {
+            if (count[i] != 0) {
                 return false;
             }
-            
-
         }
 
-        return dict.Count == 0;
-
+        return true;
     }
 }
