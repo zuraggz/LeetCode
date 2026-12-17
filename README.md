@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/zuraggz/LeetCode/tree/master/0049-group-anagrams) |
+| [0125-valid-palindrome](https://github.com/zuraggz/LeetCode/tree/master/0125-valid-palindrome) |
 | [0205-isomorphic-strings](https://github.com/zuraggz/LeetCode/tree/master/0205-isomorphic-strings) |
 | [0290-word-pattern](https://github.com/zuraggz/LeetCode/tree/master/0290-word-pattern) |
 | [0344-reverse-string](https://github.com/zuraggz/LeetCode/tree/master/0344-reverse-string) |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0125-valid-palindrome](https://github.com/zuraggz/LeetCode/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/zuraggz/LeetCode/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/zuraggz/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 ## Binary Search
