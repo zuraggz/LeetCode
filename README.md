@@ -32,11 +32,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0049-group-anagrams](https://github.com/zuraggz/LeetCode/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/zuraggz/LeetCode/tree/master/0128-longest-consecutive-sequence) |
+| [0283-move-zeroes](https://github.com/zuraggz/LeetCode/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/zuraggz/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 ## Two Pointers
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/zuraggz/LeetCode/tree/master/0125-valid-palindrome) |
+| [0283-move-zeroes](https://github.com/zuraggz/LeetCode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/zuraggz/LeetCode/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/zuraggz/LeetCode/tree/master/0349-intersection-of-two-arrays) |
 ## Binary Search
